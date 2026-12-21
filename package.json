@@ -1,0 +1,13 @@
+{
+  "name": "trip-globe",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A one-page trip itinerary on a 3D globe, with a shared list of places to maybe visit.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

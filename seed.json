@@ -1,0 +1,7 @@
+{
+  "_comment": "Starting Maybe list, copied to DATA_DIR/maybe.json on first run only. These two are samples; use an empty list to start with nothing.",
+  "items": [
+    { "name": "Moerenuma Park", "note": "Sample item: a park laid out as one large sculpture.", "lat": 43.122, "lon": 141.4285 },
+    { "name": "Sapporo Beer Museum", "note": "Sample item without a pin." }
+  ]
+}
